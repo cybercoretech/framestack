@@ -73,7 +73,7 @@ jobs:
       typescript: ${{ steps.manifests.outputs.typescript }}
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Find workspace manifests
         id: manifests
