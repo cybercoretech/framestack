@@ -153,7 +153,7 @@ jobs:
 
       - name: Cache cargo-leptos
         id: cargo-leptos-cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cargo/bin/cargo-leptos
           key: cargo-leptos-0.3.12-${{ runner.os }}
