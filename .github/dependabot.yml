@@ -18,3 +18,9 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # TypeScript 7 removed `baseUrl`, which @docusaurus/tsconfig 3.10 still
+      # sets, so the website's typecheck fails on it (#27). Minor and patch
+      # updates still come; drop this once Docusaurus supports TypeScript 7.
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
