@@ -4,6 +4,10 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # This action's tag is the Rust version it installs (@1.85 = the MSRV in
+      # Cargo.toml), not a release of the action. A bump breaks the MSRV job.
+      - dependency-name: dtolnay/rust-toolchain
 
   - package-ecosystem: cargo
     directory: /
